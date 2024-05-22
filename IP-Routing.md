@@ -1,0 +1,3 @@
+Ysu gewoon:
+
+ip routing
